@@ -1,0 +1,20 @@
+[
+    {
+        "name": "Rahul",
+        "age": 20,
+        "city": "Pune",
+        "marks": 85
+    },
+    {
+        "name": "Priya",
+        "age": 21,
+        "city": "Mumbai",
+        "marks": 92
+    },
+    {
+        "name": "Amit",
+        "age": 22,
+        "city": "Nagpur",
+        "marks": 70
+    }
+]
